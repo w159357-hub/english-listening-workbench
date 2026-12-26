@@ -1,2 +1,14 @@
-# english-listening-workbench
-English textbook listening workbench: full/paragraph audio, word-by-word pronunciation and highlight (4 lessons, offline single HTML).
+# 课文听力工作台
+
+单文件英语课文听力工作台，内置 4 篇课文的朗读音频与逐词时间戳，无需联网、无需安装，浏览器直接打开 `index.html` 即可使用。
+
+## 功能
+- 顶部切换 4 篇课文
+- 全文连续朗读 / 暂停 / 停止，语速 0.6x - 1.2x
+- 按段落分段听（左侧段落目录带时长）
+- 点击任意单词单独听发音（Web Audio 精确切片）
+- 播放时当前段落与当前单词高亮跟随，自动滚动
+- 字号调节、手机端单列适配
+
+## 使用
+直接打开在线页面，或下载 `index.html` 到电脑 / 手机后用浏览器打开。手机建议使用 Chrome / Edge / Safari。
